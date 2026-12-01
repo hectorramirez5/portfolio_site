@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge">
+        <title>Hector's Portfolio Site</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=BBH+Bartle&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    </head>
+    <body class="wallpaper">
+
+        <div>
+            <h1 class="title text-white text-5xl text-center m-6 p-4 shadow-xl">Hector's Portfolio Site</h1>
+        </div>
+        
+        <div class="grid grid-cols-6 gap-4">
+
+            <div class="grid grid-flow-col col-start-1 col-end-3 place-self-center transition duration-150 ease-in-out hover:scale-110">
+
+                <div class="col-span-3">
+                    <a href="projects.html">
+                        <p class="text-5xl drop-shadow-xl/50 ">📂</p>
+                    <br>
+                    <p class="-m-3 text-center text-white">Projects</p></a>
+                </div>
+                
+            </div>
+
+            <div class="col-start-1 col-end-3 place-self-center transition duration-150 ease-in-out hover:scale-110">
+
+                <br>
+                <button command="show-modal" commandFor="my-modal">
+                <img class="inline-20" src="images/092.png">
+                <br>
+                <p class="-m-5 text-center text-white">Tech Stack</p>
+                </button>
+                <br>
+
+                <div class="modal grid grid-cols-6 gap-4">
+                    <dialog id="my-modal" class="m-8 wallpaper_two rounded-xl">
+                        <h1 class="text-5xl text-center title text-black m-8 p-10">Tech Stack</h1>
+
+                        <div class="grid grid-cols-5 gap-4 regulartext p-10">
+                            
+                            <div class="text-center text-black transition duration-150 ease-in-out hover:scale-110">HTML5
+                                <img class="m-1 p-2 h-24 w-sm" src="images/html5.svg">
+                            </div>
+
+                            <div class="text-center text-black transition duration-150 ease-in-out hover:scale-110">CSS3
+                                <img class="m-1 p-2 h-24 w-sm" src="images/css3.svg">
+                            </div>
+
+                            <div class="text-center text-black transition duration-150 ease-in-out hover:scale-110">Bootstrap
+                                <img class="m-1 p-2 h-24 w-sm" src="images/bootstrap.svg">
+                            </div>
+
+                            <div class="text-center text-black transition duration-150 ease-in-out hover:scale-110">Tailwind
+                                <img class="m-1 p-2 h-24 w-sm" src="images/tailwindcss.svg">
+                            </div>
+
+                            <div class="text-center text-black transition duration-150 ease-in-out hover:scale-110">JavaScript
+                                <img class="m-1 p-2 h-24 w-sm" src="images/javascript.svg">
+                            </div>
+
+                            <div class="text-center text-black transition duration-150 ease-in-out hover:scale-110">React
+                                <img class="m-1 p-2 h-24 w-sm" src="images/react.svg">
+                            </div>
+
+                            <div class="text-center text-black transition duration-150 ease-in-out hover:scale-110">PHP
+                                <img class="m-1 p-2 h-24 w-sm" src="images/php.svg">
+                            </div>
+
+                            <div class="text-center text-black transition duration-150 ease-in-out hover:scale-110">Bash
+                                <img class="m-1 p-2 h-24 w-sm" src="images/bash.svg">
+                            </div>
+
+                            <div class="text-center text-black transition duration-150 ease-in-out hover:scale-110">Github
+                                <img class="m-1 p-2 h-24 w-sm" src="images/github.svg">
+                            </div>
+
+                            <div class="text-center text-black transition duration-150 ease-in-out hover:scale-110">GIT
+                                <img class="m-1 p-2 h-24 w-sm" src="images/git.svg">
+                            </div>
+                            
+                        </div>
+                        <navbar>
+                            <button class="buttonNav transition duration-150 ease-in-out hover:scale-105 m-4 p-4 border-2 rounded-solid rounded-sm" commandFor="my-modal" command="close"><label>Back</label></button>
+                        </navbar>
+                    </dialog>
+                </div>
+            </div>
+
+            <div class="col-start-5 col-end-7">
+                
+                <div class="bg-white p-2 mr-4 box-border border-solid border-black border-2 rounded-2xl drop-shadow-xl">
+                    <p class="text-black text-center text-lg text-wrap">Welcome to my portfolio site!</p>
+                    <p class="text-black text-center text-lg text-wrap">I wanted this site to mimic an operating system, so here it is!</p>
+                </div>
+            
+            </div>
+
+            <div class="col-start-1 col-end-3 place-self-center transition duration-150 ease-in-out hover:scale-110">
+                <br>
+                <a href="about_me.html"><p><img class="about_me inline-20 drop-shadow-xl/50" src="images/about_me.png"></p>
+                <br>
+                <p class="-m-4 text-center text-white">About Me</p></a>
+            </div>
+
+            
+        
+            <div class="col-start-1 col-end-7 bg-blue-600">
+
+                <footer class="absolute bottom-9 right-9 transition ease-in-out duration-150 hover:scale-110 text-white font-bold">Version 1.0</footer>
+
+            </div>
+
+        </div>
+
+        
+
+    </body>
+</html>

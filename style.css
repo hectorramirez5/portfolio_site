@@ -1,0 +1,92 @@
+.wallpaper {
+    background-image: url("images/portfoliobackground.png");
+}
+
+.wallpaper_two {
+    background-color: #d33f2e;
+}
+
+.title {
+    font-family: BBH Bartle;
+    font-size: 35px;
+}
+
+.regulartext {
+    color:white;
+    font-family: BBH Bartle;
+}
+
+@view-transition {
+    navigation: auto;
+}
+
+body {
+    view-transition-name: page-content;
+}
+
+.about_image {
+    height: 100px;
+    weight: 100px;
+}
+
+.about_me {
+    view-transition-name: article-image;
+}
+
+@keyframes slide-out {
+    to {
+        translate: -100vw;
+    }
+}
+
+@keyframes slide-in {
+    from {
+        translate: 100vw;
+    }
+}
+
+.modal {
+    font-family: BBH Bartle;
+}
+
+dialog {
+    opacity: 0;
+    scale: 0.8;
+    transition:
+        opacity 400ms ease,
+        scale 400ms ease,
+        display 400ms allow-discrete,
+        overlay 400ms allow-discrete;
+}
+
+dialog[open] {
+    opacity: 1;
+    scale: 1;
+
+    @starting-style {
+        opacity: 0;
+        scale: 0.8;
+    }
+}
+
+dialog::backdrop {
+    opacity: 0;
+    transition:
+    opacity 400ms ease,
+    display 400ms allow-discrete,
+    overlay 400ms allow-discrete;
+}
+
+dialog[open]::backdrop {
+    opacity: 1;
+
+    @starting-style {
+        opacity: 0;
+    }
+}
+
+.buttonNav {
+    position: fixed;
+    top: 0;
+    left: 0;
+}
